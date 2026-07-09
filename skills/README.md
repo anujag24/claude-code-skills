@@ -1,33 +1,30 @@
 # Skills
 
-Each subdirectory is a Claude Code skill installable via the `~/.claude/skills/` directory.
+Each subdirectory is a Claude Code skill installable via `~/.claude/skills/`.
 
 ## How Claude Code skills work
 
 A skill is a directory containing a `SKILL.md` file. Claude Code discovers skills placed under
 `~/.claude/skills/` and makes them available as `/slash-commands` in the prompt.
 
-When you type `/save-session`, Claude Code reads the `SKILL.md` for that skill and executes it
-as a set of instructions within your current session.
+## Installing skills
 
-## Installing skills from this repo
-
-**Option 1 — copy individual skills:**
+**Copy a single skill:**
 ```bash
-cp -r save-session ~/.claude/skills/
+cp -r skills/save-session ~/.claude/skills/
 ```
 
-**Option 2 — symlink for live updates (if you've cloned this repo):**
+**Symlink for live updates (if you've cloned this repo):**
 ```bash
-ln -s $(pwd)/save-session ~/.claude/skills/save-session
+ln -s $(pwd)/skills/save-session ~/.claude/skills/save-session
 ```
 
-**Option 3 — use the pre-structured `.claude/skills/` directory:**
-
-This repo ships a `.claude/skills/` layout you can merge directly:
+**Install all skills at once:**
 ```bash
-cp -r .claude/skills/* ~/.claude/skills/
+cp -r skills/* ~/.claude/skills/
 ```
+
+After installing, restart Claude Code and invoke the skill with its `/` command.
 
 ## Available skills
 
