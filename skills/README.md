@@ -31,3 +31,4 @@ After installing, restart Claude Code and invoke the skill with its `/` command.
 | Skill | Command | Purpose |
 |-------|---------|---------|
 | [save-session](./save-session/SKILL.md) | `/save-session <name>` | Save session context before compaction drops it |
+| [prfaq](./prfaq/SKILL.md) | `/prfaq <product-name>` | Generate an Amazon-style PR/FAQ working-backwards document |

@@ -14,6 +14,7 @@ under `~/.claude/skills/` and are invoked with a `/` prefix.
 | Skill | Command | Purpose |
 |-------|---------|---------|
 | [save-session](./skills/save-session/SKILL.md) | `/save-session <name>` | Save full session context before compaction drops it |
+| [prfaq](./skills/prfaq/SKILL.md) | `/prfaq <product-name>` | Generate an Amazon-style PR/FAQ working-backwards document |
 
 ---
 
@@ -47,7 +48,23 @@ context it needs to continue coherently in the next session without repeating th
 
 ---
 
-## Installing skills
+### [`/prfaq`](./skills/prfaq/SKILL.md)
+
+Guides you through producing a rigorous Amazon Working Backwards PR/FAQ — a press release written
+*before* building the product, forcing customer-centric thinking.
+
+**What it does:** Asks 7 focused questions one at a time (no suggestions, no examples — just the
+question), then drafts a full PR/FAQ with press release and 8 FAQ sections covering customer value,
+differentiation, execution, business model, data/security, and honest risks. Runs a self-review
+checklist before delivering and offers iteration on weak sections.
+
+**Usage:**
+```
+/prfaq <product-name>        # e.g. /prfaq agentic-ERP
+/prfaq                       # prompts for the product name
+```
+
+---
 
 **Option 1 — copy a single skill:**
 ```bash
